@@ -1,0 +1,75 @@
+# ==== Python / OS ==== 
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environments
+.venv/
+venv/
+env/
+
+# ==== Project: data / models / artifacts (DO NOT COMMIT) ====
+
+# Raw / evaluation / processed datasets
+data/
+evaluation_data/
+processed_data/
+sample_data/
+
+# Downloaded / fine-tuned models & checkpoints
+models/
+whisper_lora_output/
+
+# Training runs / experiment trackers
+**/runs/
+**/wandb/
+**/lightning_logs/
+
+# Local evaluation artifacts
+whisper_code/evaluation_results/
+
+# Local virtualenv shipped in repo tree
+whisper_code/whisper_env/
+
+# Common ML weight formats
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/*.bin
+**/*.safetensors
+**/*.onnx
+**/*.tflite
+**/*.engine
+
+# Common audio assets (keep repo lightweight)
+**/*.wav
+**/*.mp3
+**/*.flac
+**/*.m4a
+**/*.ogg
+**/*.aac
+**/*.wma
+**/*.pcm
+**/*.raw
+
+# Logs / temporary outputs
+*.log
+*.tmp
+*.bak
+
+# Caches
+.cache/
+**/.cache/
